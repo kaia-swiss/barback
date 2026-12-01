@@ -1,0 +1,5 @@
+HANDOFF.md
+documentation/
+.DS_Store
+*.zip
+build/
