@@ -2,7 +2,13 @@
 
 Hide menu bar icons behind a dot on macOS 26 and 27, using the system's own "Allow in the Menu Bar" switch. Free, one Swift file, MIT.
 
-<!-- screenshot: docs/screenshot.png -->
+Hidden: only the dot and the icons right of it stay.
+
+![Menu bar with icons hidden behind the filled dot](docs/hidden.png)
+
+Shown: click the dot and the hidden icons come back (outlined dot).
+
+![Menu bar with all icons shown and the outlined dot](docs/shown.png)
 
 ## Why it exists
 
